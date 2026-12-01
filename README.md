@@ -8,7 +8,7 @@ I came to analytics through an unconventional path and learned by building thing
 
 - Running scheduled Python pipelines that pull from Redshift, Shopify, and NetSuite and land in Sheets, Slack, Asana, and email for five brands. They also run a daily data-quality suite against the warehouse and an hourly Black Friday–Cyber Monday sales tracker on Neon. Retired Alteryx by porting its workflows into them.
 - Spending more of my time on stand-alone apps than on Claude artifacts.
-- Running dozens of scheduled Claude agents for recurring work. Claude also writes the commentary on a weekly marketing report.
+- Running dozens of scheduled Claude agents for recurring work.
 
 ### Currently running
 

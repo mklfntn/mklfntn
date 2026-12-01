@@ -1,43 +1,28 @@
-### Data and Analytics Lead building data infrastructure that compounds. Mostly Python, Redshift, and LLMs that find the insight before you ask.
+### Data and analytics lead at The Digital Stronghold. Mostly Python, Redshift, and Claude.
 
 ---
 
-I came to analytics through an unconventional path and learned by building, which still describes how I work. Most interested in where LLMs and natural-language tools intersect with operational analytics — less dashboards-on-request, more insight that finds you.
+I came to analytics through an unconventional path and learned by building things, which is still how I work. These days most of that building happens with Claude.
 
 ### Now
 
-- Leading data and analytics at The Digital Stronghold.
-- Running scheduled Python pipelines that move data from Redshift, Shopify, and NetSuite into the places people actually look, across a five-brand portfolio — plus a daily data-quality suite that tests the warehouse itself. Retired Alteryx by porting its workflows into them.
-- Wiring LLMs into the workflows that used to need a meeting.
+- Running scheduled Python pipelines that pull from Redshift, Shopify, and NetSuite and land in Sheets, Slack, Asana, and email for five brands. They also run a daily data-quality suite against the warehouse and an hourly Black Friday–Cyber Monday sales tracker on Neon. Retired Alteryx by porting its workflows into them.
+- Spending more of my time on stand-alone apps than on Claude artifacts.
+- Running dozens of scheduled Claude agents for recurring work.
 
 ### Currently running
 
 ```python
 stack = {
     "warehouse":     "Amazon Redshift",
+    "app database":  "Neon (Postgres)",
     "language":      "Python 3.12",
     "orchestration": "APScheduler on Heroku",
     "outputs":       ["Google Sheets", "Slack", "Asana", "email"],
     "upstream":      ["Shopify (ShopifyQL)", "NetSuite (SuiteQL)"],
-    "ai":            ["Claude Code", "custom skills", "tool use", "structured output"],
+    "ai":            ["Claude Code", "custom skills", "scheduled agents", "tool use", "structured output"],
 }
 ```
-
-### How I work
-
-- Build the boring plumbing first. Insight is downstream of infrastructure.
-- Pipelines should compound — each one makes the next cheaper.
-- The best dashboard is the one that doesn't need to exist.
-- Optimize for "didn't have to ask" over "found it on page 3."
-- Self-taught. Still learning by shipping.
-- A repeated analytics task becomes a Claude Code skill, not a one-off prompt.
-
-### Thinking about
-
-- LLMs as the query layer over the warehouse — not chatbots, not text-to-SQL demos, but agents wired into real operational data.
-- Using LLMs for narrative and story-telling.
-- The half-life of a dashboard. If dashboards decay fast, the cost isn't building them, it's maintaining them.
-- Analytics as a system with maintenance cost, not a deliverable
 
 ### Reach me
 

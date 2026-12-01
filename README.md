@@ -1,15 +1,14 @@
-### Data and Analytics Lead building data infrastructure that compounds. Mostly Python, Redshift, and LLMs that find the insight before you ask.
+### Data and analytics lead at The Digital Stronghold. Mostly Python, Redshift, and Claude.
 
 ---
 
-I came to analytics through an unconventional path and learned by building, which still describes how I work. Most interested in where LLMs and natural-language tools intersect with operational analytics — less dashboards-on-request, more insight that finds you.
+I came to analytics through an unconventional path and learned by building things, which is still how I work. These days most of that building happens with Claude.
 
 ### Now
 
-- Leading data and analytics at The Digital Stronghold.
-- Running scheduled Python pipelines that move data from Redshift, Shopify, and NetSuite into the places people actually look, across a five-brand portfolio — plus a daily data-quality suite that tests the warehouse itself, and an hourly Black Friday–Cyber Monday sales tracker on Neon. Retired Alteryx by porting its workflows into them.
-- Building stand-alone apps now, not just Claude artifacts.
-- Running about 35 scheduled Claude agents for recurring work. Claude also writes the commentary on a weekly marketing report.
+- Running scheduled Python pipelines that pull from Redshift, Shopify, and NetSuite and land in Sheets, Slack, Asana, and email for five brands. They also run a daily data-quality suite against the warehouse and an hourly Black Friday–Cyber Monday sales tracker on Neon. Retired Alteryx by porting its workflows into them.
+- Spending more of my time on stand-alone apps than on Claude artifacts.
+- Running dozens of scheduled Claude agents for recurring work. Claude also writes the commentary on a weekly marketing report.
 
 ### Currently running
 
@@ -24,13 +23,6 @@ stack = {
     "ai":            ["Claude Code", "custom skills", "scheduled agents", "tool use", "structured output"],
 }
 ```
-
-### How I work
-
-- Get the plumbing right first. The analysis gets easier after that.
-- Each pipeline should make the next one cheaper to build.
-- If I do something twice, it becomes a Claude Code skill or a scheduled agent.
-- Self-taught, and still learning by building things.
 
 ### Reach me
 
